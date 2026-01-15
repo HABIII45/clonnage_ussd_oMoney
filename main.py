@@ -424,7 +424,7 @@ def menu_principal():
       
     elif choix_fait=="5":
        for i in transferts:
-          print("type de transaction:",i['type'],",montant de la transaction:",i['montant'],",numero tel:",i['numero'])
+          print("type de transaction:",i['type'],",montant de la transaction:",i['montant'],",numero tel:",i['numero'],i['statut'])
     elif choix_fait=="6":
        print("merci!a bientot")   
     else:
