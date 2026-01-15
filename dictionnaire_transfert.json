@@ -1,0 +1,14 @@
+[
+    {
+        "type": "national",
+        "montant": 1000,
+        "numero": 788909090,
+        "statut": "VALIDE"
+    },
+    {
+        "type": "international",
+        "montant": 2000,
+        "numero": 78,
+        "statut": "ANNULE"
+    }
+]
